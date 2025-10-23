@@ -1,0 +1,82 @@
+.container {
+  background-color: black;
+  color: white;
+  height: 500px;
+  padding-top: 5vh;
+}
+
+.locationIcon {
+  font-size: 20px;
+}
+
+.midFooter {
+  display: flex;
+  justify-content: space-around;
+  margin: 5vh;
+  width: 80%;
+  margin-left: 10%;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 40%;
+}
+
+.medias {
+  display: flex;
+  font-size: 20px;
+  gap: 10px;
+}
+
+.medias a {
+  color: white;
+  transition: 0.2s;
+}
+
+.medias a:hover {
+  transform: scale(1.2);
+  transition: 0.2s;
+}
+
+.bottomFooter {
+  text-align: center;
+}
+
+.bottomFooter a {
+  text-decoration: none;
+  color: white;
+  transition: 0.2s;
+  padding: 10px;
+}
+
+.bottomFooter a:hover {
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  transition: 0.2s;
+}
+
+@media screen and (max-width: 425px) {
+  .midFooter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5vh;
+    width: 80%;
+    text-align: center;
+  }
+
+  .location {
+    display: flex;
+    align-items: center;
+    width: 80%;
+  }
+
+  .locationIcon {
+    font-size: 100px;
+  }
+
+}

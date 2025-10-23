@@ -1,0 +1,174 @@
+@import url(../variables.css);
+
+.container {
+  display: flex;
+  margin-top: 10vh;
+  margin-bottom: 10vh;
+  width: 80%;
+  margin-left: 10%;
+}
+
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70%;
+}
+
+.titles {
+  margin-top: 5vh;
+  text-align: center;
+}
+
+.line {
+  height: 0.1px;
+  background-color: #dfdede;
+  width: 80%;
+}
+
+.listItem {
+  display: flex;
+  width: 75%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  justify-content: space-between;
+}
+
+.listItem h2 {
+  background-color: black;
+  color: white;
+  padding: 20px;
+}
+
+.leftItem {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.leftItem img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.rightItem {
+  display: flex;
+  gap: 3vh;
+  align-items: center;
+}
+
+.rightItem p {
+  color: orange;
+}
+
+.rightItem a {
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  padding: 9px;
+}
+
+.rightItem a:hover {
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+  text-decoration: none;
+  padding: 8px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.quantity a {
+  padding: 6px !important;
+  text-align: center;
+  font-size: 13px;
+}
+
+.quantity a:hover {
+  padding: 5px !important;
+  text-align: center;
+  font-size: 13px;
+}
+
+.quantity input {
+  outline-style: none;
+  width: 30px;
+  text-align: center;
+}
+
+.paymentContainer {
+  background-color: black;
+  color: white;
+  width: auto;
+  height: 150px;
+  padding: 15px;
+}
+
+.paymentContainer a {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 10px;
+  margin-right: 5px;
+  transition: 0.2s;
+}
+
+.paymentContainer a:hover {
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+@media screen and (max-width: 425px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    margin-left: auto !important;
+    width:100%;
+  }
+
+  .titles {
+    margin-top: 20vh;
+    text-align: center;
+  }
+
+  .listItem {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    justify-content: space-between;
+  }
+
+  .rightItem {
+    display: flex;
+    gap: 5vh;
+    align-items: center;
+  }
+
+  .rightItem p {
+    color: orange;
+  }
+
+  .paymentContainer {
+    background-color: black;
+    color: white;
+    width: auto;
+    height: 150px;
+    padding: 15px;
+  }
+}

@@ -1,0 +1,13 @@
+:root {
+  --primary-color: black;
+  --secondary-color: #737373;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap");
+
+* {
+  scroll-behavior: smooth !important;
+  font-family: "Merienda";
+  word-break: break-word;
+}
+

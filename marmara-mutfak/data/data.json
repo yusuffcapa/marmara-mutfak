@@ -1,0 +1,371 @@
+{
+    "daily-menu": [
+        {
+            "id": 28,
+            "title": "Mercimek Çorbası",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 75.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 29,
+            "title": "Düğün Çorbası",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 75.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 30,
+            "title": "Dana Kavurma",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 380.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 31,
+            "title": "Hasanpaşa Köfte",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 265.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 32,
+            "title": "Piliç Sote",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 235.00,
+            "img": "pasta.png"
+        }
+    ],
+    "menu": [
+        {
+            "id": 1,
+            "type": "breakfast",
+            "title": "Klasik Kahvaltı",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 2,
+            "type": "breakfast",
+            "title": "Kahvaltı",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 3,
+            "type": "breakfast",
+            "title": "Zengin Kahvaltı",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 230.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 4,
+            "type": "breakfast",
+            "title": "Spesyal Kahvaltı",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 5,
+            "type": "breakfast",
+            "title": "Fakir Kahvaltı",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "pasta.png"
+        },
+        {
+            "id": 6,
+            "type": "salad",
+            "title": "Klasik Salata",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 7,
+            "type": "salad",
+            "title": "Salata",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 8,
+            "type": "salad",
+            "title": "Zengin Salata",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 9,
+            "type": "salad",
+            "title": "Spesyal Salata",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 10,
+            "type": "salad",
+            "title": "Fakir Salata",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "logo.png"
+        },
+        {
+            "id": 11,
+            "type": "makarna",
+            "title": "Makarna",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 12,
+            "type": "makarna",
+            "title": "Spesyal Makarna",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 13,
+            "type": "makarna",
+            "title": "Fakir Makarna",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 14,
+            "type": "meat",
+            "title": "Fakir Salata",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 15,
+            "type": "meat",
+            "title": "Makarna",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 16,
+            "type": "meat",
+            "title": "Spesyal Makarna",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 17,
+            "type": "meat",
+            "title": "FakiR Izgara",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 18,
+            "type": "burger",
+            "title": "Fakir Makarna",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 19,
+            "type": "burger",
+            "title": "Fakir Salata",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 20,
+            "type": "burger",
+            "title": "Makarna",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 230.00,
+            "img": "pasta.png"
+        },
+        {
+            "id": 21,
+            "type": "burger",
+            "title": "Spesyal Makarna",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 22,
+            "type": "burger",
+            "title": "FakiR Izgara",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 23,
+            "type": "dessert",
+            "title": "Fakir Makarna",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "logo.png"
+        },
+        {
+            "id": 24,
+            "type": "dessert",
+            "title": "Fakir Salata",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 25,
+            "type": "dessert",
+            "title": "Makarna",
+            "description": "Mercimekler haşlanıp yeteri kadar kaynatıldıktan sonra sosu ilave edilip tabağınıza sunuluyor.",
+            "price": 230.00,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 26,
+            "type": "dessert",
+            "title": "Spesyal Makarna",
+            "description": "Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..Sahanda kırdığımız yumurtalarımız köy yumurtasıdır..",
+            "price": 230.00,
+            "img": "yemek.png"
+        },
+        {
+            "id": 27,
+            "type": "dessert",
+            "title": "FakiR Izgara",
+            "description": "Derin dondurucudan getirilen etler kuşbaşı şeklinde doğranarak sac tava da yağ ile kavurulup tabağınıza sunuluyor",
+            "price": 230.00,
+            "img": "yemek.png"
+        }
+    ],
+    "patisserie": [
+        {
+            "id": 33,
+            "type": "pasta",
+            "title": "DÜğün Pastası",
+            "description": "Düğün günlerinde kullandığımız 10 katlı müthiş pastamız.",
+            "price": 200.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 34,
+            "type": "pasta",
+            "title": "DÜğün Pastası",
+            "description": "Düğün günlerinde kullandığımız 10 katlı müthiş pastamız.",
+            "price": 200.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 35,
+            "type": "pasta",
+            "title": "DÜğün Pastası",
+            "description": "Düğün günlerinde kullandığımız 10 katlı müthiş pastamız.",
+            "price": 200.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 36,
+            "type": "pasta",
+            "title": "DÜğün Pastası",
+            "description": "Düğün günlerinde kullandığımız 10 katlı müthiş pastamız.",
+            "price": 200.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 37,
+            "type": "pasta",
+            "title": "DÜğün Pastası",
+            "description": "Düğün günlerinde kullandığımız 10 katlı müthiş pastamız.",
+            "price": 200.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 38,
+            "type": "sweet-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 39,
+            "type": "sweet-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 40,
+            "type": "sweet-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "yemek.png"
+        },
+        {
+            "id": 41,
+            "type": "sweet-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 42,
+            "type": "salty-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "logo.png"
+        },
+        {
+            "id": 43,
+            "type": "salty-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 44,
+            "type": "salty-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "kahvaltı.png"
+        },
+        {
+            "id": 45,
+            "type": "salty-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "pasta.png"
+        },
+        {
+            "id": 46,
+            "type": "salty-cookies",
+            "title": "Kurabiye",
+            "description": "Kıtır kıtır kurabiyelermiz fırından sıcak bir şekilde sunulmaktadır..",
+            "price": 120.50,
+            "img": "yemek.png"
+        }
+    ]
+}

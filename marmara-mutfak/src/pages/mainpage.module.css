@@ -1,0 +1,909 @@
+@import url(../variables.css);
+
+.loadingImage {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  z-index: 999;
+}
+
+.loadingLogo {
+  width: 400px !important;
+  object-fit: cover !important;
+  height: auto !important;
+  position: fixed;
+  top: 10%;
+}
+
+.loadingImage img {
+  width: 20%;
+  height: 20%;
+}
+
+.titles {
+  text-align: center;
+}
+
+.line {
+  height: 0.1px;
+  background-color: #dfdede;
+  margin: 3vh;
+  width: 60%;
+  margin-left: 20%;
+}
+
+.mainitem a {
+  text-decoration: none;
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  position: absolute;
+  top: 48%;
+  left: 78%;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+.mainitem a:hover {
+  text-decoration: none;
+  background-color: white;
+  color: black;
+  position: absolute;
+  top: 48%;
+  left: 78%;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+.mainitem h1 {
+  position: absolute;
+  top: 40%;
+  left: 69%;
+  color: white;
+}
+
+.main img {
+  position: relative;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.listContainer {
+  background-color: rgb(236, 236, 236);
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+}
+
+.cards {
+  text-align: center;
+  max-width: 80%;
+  margin-left: 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 4vh;
+  margin-top: 10vh;
+}
+
+.listCardShop a {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  padding: 11px;
+  color: white;
+}
+
+.listCardShop a:hover {
+  text-decoration: none;
+  border: 1px solid;
+  padding: 10px;
+  background-color: white;
+  color: black;
+}
+
+.listCard {
+  width: 350px;
+  height: auto;
+  background-color: white;
+}
+
+.listCard p {
+  color: var(--secondary-color);
+  width: 90%;
+  margin-left: 5%;
+  word-break: break-all;
+}
+
+.listCard img {
+  width: 350px;
+  object-fit: cover;
+  overflow: hidden;
+}
+
+.listCardShop {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  gap: 20px;
+}
+
+.listCardShop p {
+  font-weight: bold;
+  color: orange !important;
+  height: auto !important;
+  width: auto !important;
+}
+
+.menuButtons {
+  width: 70%;
+  margin-top: 3vh;
+  margin-left: 15%;
+  display: flex;
+  gap: 3vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.menuButtons a {
+  position: relative;
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+
+.menuButtons a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: var(--secondary-color);
+  transition: width 0.3s ease;
+}
+
+.menuButtons a:hover::after {
+  width: 100%;
+}
+
+.menuButtons .active {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.menuButtons .active::after {
+  width: 100%;
+  background-color: var(--primary-color);
+}
+
+.menuContainer {
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+}
+
+.menuCardList {
+  margin-top: 10vh;
+  margin-bottom: 10vh;
+}
+
+.menuCard {
+  display: flex;
+  gap: 3vh;
+  align-items: center;
+  width: 40%;
+  margin-left: 30%;
+}
+
+.menuCard a {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  padding: 11px;
+  font-size: 13px;
+  color: white;
+}
+
+.menuCard a:hover {
+  text-decoration: none;
+  border: 1px solid;
+  padding: 10px;
+  background-color: white;
+  color: black;
+}
+
+.menuCardImage img {
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.menuCardTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menuCardTitle p {
+  color: orange !important;
+  font-weight: bold;
+}
+
+.menuCardBody p {
+  color: var(--secondary-color);
+}
+
+.menuCardContent {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.menuCardContent p {
+  width: 80%;
+}
+
+.patisserieMenuButtons {
+  width: 70%;
+  margin-top: 3vh;
+  margin-left: 15%;
+  display: flex;
+  gap: 3vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.patisserieMenuButtons a {
+  position: relative;
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+
+.patisserieMenuButtons a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: var(--secondary-color);
+  transition: width 0.3s ease;
+}
+
+.patisserieMenuButtons a:hover::after {
+  width: 100%;
+}
+
+.patisserieMenuButtons .activePatisserie {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.patisserieMenuButtons .activePatisserie::after {
+  width: 100%;
+  background-color: var(--primary-color);
+}
+
+.aboutContainer {
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+  text-align: center;
+}
+
+.about {
+  margin-top: 5vh;
+  width: 50%;
+  word-break: break-all;
+  margin-left: 25%;
+}
+
+.about p {
+  color: var(--secondary-color);
+}
+
+.formItem {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.formItem textarea {
+  height: 300px;
+  resize: none;
+}
+
+.contactContainer {
+  padding-top: 10vh;
+  padding-bottom: 5vh;
+  background-color: black;
+  color: white;
+}
+
+.contact {
+  display: flex;
+}
+
+.contactBody {
+  width: 40%;
+  word-break: break-all;
+  padding-inline: 10vh;
+}
+
+.contactBody iframe {
+  margin-top: 3vh;
+  width: 75%;
+  height: 60%;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact form {
+  width: 30%;
+  margin-left: 20%;
+}
+
+.contact a {
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  padding: 16px;
+  font-size: 13px;
+  position: absolute;
+}
+
+.contact a:hover {
+  text-decoration: none;
+  border: 1px solid;
+  padding: 15px;
+  background-color: black;
+  color: white;
+}
+
+.formItem input,
+textarea {
+  outline-style: none;
+}
+
+@media screen and (max-width: 1620px) {
+  .mainitem h1 {
+    position: absolute;
+    top: 40%;
+    left: 65%;
+    font-size: 30px;
+    color: white;
+  }
+
+  .mainitem a {
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    position: absolute;
+    top: 48%;
+    left: 75%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .mainitem a:hover {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    position: absolute;
+    top: 48%;
+    left: 75%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .cards {
+    text-align: center;
+    max-width: 80%;
+    margin-left: 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 4vh;
+    margin-top: 10vh;
+  }
+
+  .listCard {
+    width: 375px;
+    height: auto;
+    background-color: white;
+  }
+
+  .listCardShop {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .listCard img {
+    width: 375px;
+    object-fit: cover;
+    overflow: hidden;
+  }
+
+  .listCardShop a {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 11px;
+    color: white;
+  }
+
+  .listCardShop a:hover {
+    text-decoration: none;
+    border: 1px solid;
+    padding: 10px;
+    background-color: white;
+    color: black;
+  }
+
+  .listCardShop p {
+    font-weight: bold;
+    color: orange !important;
+    height: auto !important;
+    width: auto !important;
+  }
+
+  .menuCard {
+    display: flex;
+    gap: 3vh;
+    align-items: center;
+    width: 50%;
+    margin-left: 30%;
+  }
+}
+
+@media screen and (max-width: 1440px) {
+  .mainitem h1 {
+    position: absolute;
+    top: 40%;
+    left: 55%;
+    font-size: 27px;
+    color: white;
+  }
+
+  .mainitem a {
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    position: absolute;
+    top: 48%;
+    left: 65%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .mainitem a:hover {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    position: absolute;
+    top: 48%;
+    left: 77%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .cards {
+    text-align: center;
+    max-width: 80%;
+    margin-left: 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 4vh;
+    margin-top: 10vh;
+  }
+
+  .listCard {
+    width: 300px;
+    height: auto;
+    background-color: white;
+  }
+
+  .listCardShop {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .listCard img {
+    width: 300px;
+    object-fit: cover;
+    overflow: hidden;
+  }
+
+  .listCardShop a {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 11px;
+    color: white;
+  }
+
+  .listCardShop a:hover {
+    text-decoration: none;
+    border: 1px solid;
+    padding: 10px;
+    background-color: white;
+    color: black;
+  }
+
+  .listCardShop p {
+    font-weight: bold;
+    color: orange !important;
+    height: auto !important;
+    width: auto !important;
+  }
+
+  .menuCard {
+    display: flex;
+    gap: 3vh;
+    align-items: center;
+    width: 50%;
+    margin-left: 30%;
+  }
+
+  .contactBody {
+    width: 40%;
+    word-break: break-all;
+    padding-inline: 10vh;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .mainitem h1 {
+    position: absolute;
+    top: 40%;
+    left: 60%;
+    font-size: 25px;
+    color: white;
+  }
+
+  .mainitem a {
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    position: absolute;
+    top: 48%;
+    left: 72%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .mainitem a:hover {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    position: absolute;
+    top: 48%;
+    left: 68%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .cards {
+    text-align: center;
+    max-width: 80%;
+    margin-left: 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 4vh;
+    margin-top: 10vh;
+  }
+
+  .listCard {
+    width: 250px;
+    height: auto;
+    background-color: white;
+  }
+
+  .listCardShop {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .listCard img {
+    width: 250px;
+    object-fit: cover;
+    overflow: hidden;
+  }
+
+  .listCardShop a {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 11px;
+    color: white;
+  }
+
+  .listCardShop a:hover {
+    text-decoration: none;
+    border: 1px solid;
+    padding: 10px;
+    background-color: white;
+    color: black;
+  }
+
+  .listCardShop p {
+    font-weight: bold;
+    color: orange !important;
+    height: auto !important;
+    width: auto !important;
+  }
+
+  .menuCard {
+    display: flex;
+    gap: 3vh;
+    align-items: center;
+    width: 60%;
+    margin-left: 20%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .mainitem h1 {
+    position: absolute;
+    top: 40%;
+    left: 88%;
+    font-size: 20px;
+    margin-left: -250px;
+    color: white;
+  }
+
+  .mainitem a {
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    position: absolute;
+    top: 48%;
+    left: 68%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .mainitem a:hover {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    position: absolute;
+    top: 48%;
+    left: 68%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .cards {
+    text-align: center;
+    max-width: 80%;
+    margin-left: 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4vh;
+    margin-top: 10vh;
+  }
+
+  .listCard {
+    width: 250px;
+    height: auto;
+    background-color: white;
+  }
+
+  .listCardShop {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .listCard img {
+    width: 250px;
+    object-fit: cover;
+    overflow: hidden;
+  }
+
+  .listCardShop a {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 11px;
+    color: white;
+  }
+
+  .listCardShop a:hover {
+    text-decoration: none;
+    border: 1px solid;
+    padding: 10px;
+    background-color: white;
+    color: black;
+  }
+
+  .listCardShop p {
+    font-weight: bold;
+    color: orange !important;
+    height: auto !important;
+    width: auto !important;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .mainitem h1 {
+    position: absolute;
+    top: 40%;
+    left: 70%;
+    font-size: 20px;
+    margin-left: -250px;
+    color: white;
+  }
+
+  .mainitem a {
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    position: absolute;
+    top: 48%;
+    left: 35%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .mainitem a:hover {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    position: absolute;
+    top: 48%;
+    left: 35%;
+    padding: 10px;
+    transition: 0.2s;
+  }
+
+  .cards {
+    text-align: center;
+    max-width: 75%;
+    margin-left: 12.5%;
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-top: 10vh;
+  }
+
+  .listCard {
+    width: 100%;
+    height: auto;
+    background-color: white;
+  }
+
+  .listCardShop {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .listCard img {
+    width: 100%;
+    object-fit: cover;
+    overflow: hidden;
+  }
+
+  .listCardShop a {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 11px;
+    color: white;
+  }
+
+  .listCardShop a:hover {
+    text-decoration: none;
+    border: 1px solid;
+    padding: 10px;
+    background-color: white;
+    color: black;
+  }
+
+  .listCardShop p {
+    font-weight: bold;
+    color: orange !important;
+    height: auto !important;
+    width: auto !important;
+  }
+
+  .menuCard {
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+    align-items: center;
+    width: 50%;
+    margin-left: 30%;
+  }
+
+  .menuButtons {
+    width: 70%;
+    margin-top: 3vh;
+    margin-left: 15%;
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contactContainer {
+    display: flex;
+    flex-direction: column;
+    padding-top: 10vh;
+    padding-bottom: 5vh;
+    background-color: black;
+    color: white;
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .contactBody {
+    margin-top: 10vh;
+    width: 60%;
+    word-break: break-all;
+  }
+
+  .contactBody iframe {
+    margin-top: 3vh;
+    width: 100%;
+  }
+
+  .contactItem {
+    display: flex;
+    align-items: center;
+  }
+
+  .contact form {
+    width: 65%;
+  }
+
+  .contact a {
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    padding: 16px;
+    font-size: 13px;
+    position: absolute;
+  }
+
+  .contact a:hover {
+    text-decoration: none;
+    border: 1px solid;
+    padding: 15px;
+    background-color: black;
+    color: white;
+  }
+
+  .icons {
+    font-size: 50px
+  }
+
+}
