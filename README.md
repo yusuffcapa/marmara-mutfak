@@ -29,5 +29,5 @@ Ayrıca firma hakkında bilgi edinebilecekleri bir “Hakkımızda” bölümü 
 
 ## 🖥️ Ekran Görüntüsü
 
-> ![Marmara Mutfak Anasayfa](./screenshots/homepage.png)
+> ![Marmara Mutfak Anasayfa](https://github.com/yusuffcapa/marmara-mutfak/blob/6fd4bedfe39e8ece62dca9036f0b3d6b1c29d77f/MUTFAK%20WEB%20S%C4%B0TE.png)
 
